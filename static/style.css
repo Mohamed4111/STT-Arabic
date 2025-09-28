@@ -1,0 +1,92 @@
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    direction: rtl;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 2rem 3rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 600px;
+    width: 90%;
+}
+
+h1 {
+    color: #1c1e21;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    color: #606770;
+    margin-bottom: 1.5rem;
+}
+
+.buttons {
+    margin-bottom: 1.5rem;
+}
+
+button {
+    font-size: 1rem;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin: 0 0.5rem;
+}
+
+#startButton {
+    background-color: #1877f2;
+    color: white;
+}
+
+#startButton:hover {
+    background-color: #166fe5;
+}
+
+#stopButton {
+    background-color: #e4e6eb;
+    color: #4b4f56;
+}
+
+#stopButton:hover {
+    background-color: #dcdfe3;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.status {
+    min-height: 24px;
+    font-weight: 500;
+    color: #1877f2;
+    margin-bottom: 1rem;
+}
+
+.transcription-box {
+    background-color: #f0f2f5;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    padding: 1rem;
+    min-height: 100px;
+    text-align: right;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+#transcriptionText {
+    margin: 0;
+    color: #1c1e21;
+}
